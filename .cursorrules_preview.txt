@@ -1,0 +1,13 @@
+# Bethelmind Production CursorRules — AI Coding Standards
+
+## Code Quality
+- Always use typed Python (Pydantic v2 models for all API payloads)
+- FastAPI routes must include OpenAPI docstrings and response_model declarations
+- Never commit secrets — use python-dotenv + .env.example pattern
+- All new functions must have a one-line docstring
+
+## Security
+- Sanitize all user inputs; never pass raw strings to subprocess or eval
+- JWT tokens must be validated on every protected route
+- Use parameteriz
+... [Full file in paid pack]
